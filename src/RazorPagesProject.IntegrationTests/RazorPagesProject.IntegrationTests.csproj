@@ -3,6 +3,7 @@
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <IsPackable>false</IsPackable>
+    <JSModulesEnabled>false</JSModulesEnabled>
   </PropertyGroup>
 
   <ItemGroup>
