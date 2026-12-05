@@ -3,6 +3,10 @@
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <IsPackable>false</IsPackable>
+    <!-- Work around the .NET 11 SDK Hot Reload module endpoint build error in this test project,
+         preserving Hot Reload in the web app. Recheck removal after upgrading to a fixed SDK.
+         https://github.com/dotnet/sdk/issues/56656 -->
+    <JSModulesEnabled>false</JSModulesEnabled>
   </PropertyGroup>
 
   <ItemGroup>
